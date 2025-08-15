@@ -1,0 +1,134 @@
+{
+  "search_params": {
+    "category": "custom",
+    "limit": 10,
+    "custom_keywords": "React developer",
+    "location": null,
+    "search_timestamp": "2025-08-15T14:50:35.794750"
+  },
+  "results": {
+    "total_found": 10,
+    "profiles": [
+      {
+        "profile_url": "https://linkedin.com/in/hnielsen",
+        "name": "Harrison Nielsen",
+        "headline": "React developer | Building Innovative Solutions",
+        "location": "Amsterdam, Netherlands",
+        "industry": "Computer Software",
+        "profile_id": "hnielsen",
+        "search_keyword": "React developer",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:50:35.794658",
+        "category": "custom"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/alexandrab",
+        "name": "Alexandra Bennett",
+        "headline": "React developer | Building Innovative Solutions",
+        "location": "Berlin, Germany",
+        "industry": "Computer Software",
+        "profile_id": "alexandrab",
+        "search_keyword": "React developer",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:50:35.794660",
+        "category": "custom"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/quintonj",
+        "name": "Quinton Johnson",
+        "headline": "React developer | Cloud & Mobile Technologies",
+        "location": "Stockholm, Sweden",
+        "industry": "Information Technology",
+        "profile_id": "quintonj",
+        "search_keyword": "React developer",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:50:35.794661",
+        "category": "custom"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/tiffanyd",
+        "name": "Tiffany Davidson",
+        "headline": "React developer | Cloud & Mobile Technologies",
+        "location": "Austin, TX",
+        "industry": "Information Technology",
+        "profile_id": "tiffanyd",
+        "search_keyword": "React developer",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:50:35.794663",
+        "category": "custom"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/daniel-chen-19",
+        "name": "Daniel Chen",
+        "headline": "React developer | Building Innovative Solutions",
+        "location": "Sydney, Australia",
+        "industry": "Computer Software",
+        "profile_id": "daniel-chen-19",
+        "search_keyword": "React developer",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:50:35.794664",
+        "category": "custom"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/vlopez",
+        "name": "Victoria Lopez",
+        "headline": "Senior React developer at Tech Company",
+        "location": "Vancouver, BC",
+        "industry": "Computer Software",
+        "profile_id": "vlopez",
+        "search_keyword": "React developer",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:50:35.794665",
+        "category": "custom"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/tkumar",
+        "name": "Tiffany Kumar",
+        "headline": "Experienced React developer | Full Stack Development",
+        "location": "Amsterdam, Netherlands",
+        "industry": "Internet",
+        "profile_id": "tkumar",
+        "search_keyword": "React developer",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:50:35.794667",
+        "category": "custom"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/leonardo-lopez-35",
+        "name": "Leonardo Lopez",
+        "headline": "React developer | Building Innovative Solutions",
+        "location": "Stockholm, Sweden",
+        "industry": "Internet",
+        "profile_id": "leonardo-lopez-35",
+        "search_keyword": "React developer",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:50:35.794668",
+        "category": "custom"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/katherine-fischer-89",
+        "name": "Katherine Fischer",
+        "headline": "React developer | Cloud & Mobile Technologies",
+        "location": "Toronto, ON",
+        "industry": "Computer Software",
+        "profile_id": "katherine-fischer-89",
+        "search_keyword": "React developer",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:50:35.794669",
+        "category": "custom"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/zachary-patel-53",
+        "name": "Zachary Patel",
+        "headline": "React developer | Building Innovative Solutions",
+        "location": "San Francisco, CA",
+        "industry": "Computer Software",
+        "profile_id": "zachary-patel-53",
+        "search_keyword": "React developer",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:50:35.794671",
+        "category": "custom"
+      }
+    ]
+  }
+}

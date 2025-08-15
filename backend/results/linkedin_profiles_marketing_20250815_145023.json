@@ -1,0 +1,74 @@
+{
+  "search_params": {
+    "category": "marketing",
+    "limit": 8,
+    "custom_keywords": null,
+    "location": null,
+    "search_timestamp": "2025-08-15T14:50:23.012657"
+  },
+  "results": {
+    "total_found": 5,
+    "profiles": [
+      {
+        "profile_url": "https://linkedin.com/in/elizabethf",
+        "name": "Elizabeth Fischer",
+        "headline": "marketing manager | Growth & Strategy",
+        "location": "Seattle, WA",
+        "industry": "Marketing and Advertising",
+        "profile_id": "elizabethf",
+        "search_keyword": "marketing manager",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:50:23.012586",
+        "category": "marketing"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/zachary-lopez",
+        "name": "Zachary Lopez",
+        "headline": "digital marketing | Growth & Strategy",
+        "location": "New York, NY",
+        "industry": "Marketing and Advertising",
+        "profile_id": "zachary-lopez",
+        "search_keyword": "digital marketing",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:50:23.012588",
+        "category": "marketing"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/victoria-fischer",
+        "name": "Victoria Fischer",
+        "headline": "marketing specialist | Growth & Strategy",
+        "location": "Amsterdam, Netherlands",
+        "industry": "Public Relations",
+        "profile_id": "victoria-fischer",
+        "search_keyword": "marketing specialist",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:50:23.012590",
+        "category": "marketing"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/xander-lopez",
+        "name": "Xander Lopez",
+        "headline": "Senior growth marketing Manager",
+        "location": "Vancouver, BC",
+        "industry": "Public Relations",
+        "profile_id": "xander-lopez",
+        "search_keyword": "growth marketing",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:50:23.012591",
+        "category": "marketing"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/francesco-singh",
+        "name": "Francesco Singh",
+        "headline": "Senior content marketing Manager",
+        "location": "New York, NY",
+        "industry": "Marketing and Advertising",
+        "profile_id": "francesco-singh",
+        "search_keyword": "content marketing",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:50:23.012592",
+        "category": "marketing"
+      }
+    ]
+  }
+}

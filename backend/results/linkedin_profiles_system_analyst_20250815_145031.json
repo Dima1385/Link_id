@@ -1,0 +1,134 @@
+{
+  "search_params": {
+    "category": "system_analyst",
+    "limit": 12,
+    "custom_keywords": null,
+    "location": null,
+    "search_timestamp": "2025-08-15T14:50:31.581198"
+  },
+  "results": {
+    "total_found": 10,
+    "profiles": [
+      {
+        "profile_url": "https://linkedin.com/in/tiffany-nielsen",
+        "name": "Tiffany Nielsen",
+        "headline": "Lead business analyst | Process Optimization",
+        "location": "New York, NY",
+        "industry": "Financial Services",
+        "profile_id": "tiffany-nielsen",
+        "search_keyword": "business analyst",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:50:31.581105",
+        "category": "system_analyst"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/catherined",
+        "name": "Catherine Davidson",
+        "headline": "business analyst | Data-Driven Insights",
+        "location": "New York, NY",
+        "industry": "Management Consulting",
+        "profile_id": "catherined",
+        "search_keyword": "business analyst",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:50:31.581107",
+        "category": "system_analyst"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/tiffanyd",
+        "name": "Tiffany Davidson",
+        "headline": "Senior system analyst at Consulting Firm",
+        "location": "Seattle, WA",
+        "industry": "Financial Services",
+        "profile_id": "tiffanyd",
+        "search_keyword": "system analyst",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:50:31.581109",
+        "category": "system_analyst"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/rbennett",
+        "name": "Rebecca Bennett",
+        "headline": "Lead system analyst | Process Optimization",
+        "location": "Stockholm, Sweden",
+        "industry": "Information Technology",
+        "profile_id": "rbennett",
+        "search_keyword": "system analyst",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:50:31.581110",
+        "category": "system_analyst"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/elizabeth-fischer-80",
+        "name": "Elizabeth Fischer",
+        "headline": "data analyst | Data-Driven Insights",
+        "location": "Austin, TX",
+        "industry": "Information Technology",
+        "profile_id": "elizabeth-fischer-80",
+        "search_keyword": "data analyst",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:50:31.581112",
+        "category": "system_analyst"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/bchen",
+        "name": "Benjamin Chen",
+        "headline": "data analyst | Business Intelligence",
+        "location": "San Francisco, CA",
+        "industry": "Information Technology",
+        "profile_id": "bchen",
+        "search_keyword": "data analyst",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:50:31.581113",
+        "category": "system_analyst"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/harrison-miller-70",
+        "name": "Harrison Miller",
+        "headline": "IT analyst | Data-Driven Insights",
+        "location": "Sydney, Australia",
+        "industry": "Information Technology",
+        "profile_id": "harrison-miller-70",
+        "search_keyword": "IT analyst",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:50:31.581115",
+        "category": "system_analyst"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/william-lopez-67",
+        "name": "William Lopez",
+        "headline": "IT analyst | Data-Driven Insights",
+        "location": "London, UK",
+        "industry": "Financial Services",
+        "profile_id": "william-lopez-67",
+        "search_keyword": "IT analyst",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:50:31.581116",
+        "category": "system_analyst"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/gabriellad",
+        "name": "Gabriella Davidson",
+        "headline": "systems engineer | Cloud & Mobile Technologies",
+        "location": "London, UK",
+        "industry": "Computer Software",
+        "profile_id": "gabriellad",
+        "search_keyword": "systems engineer",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:50:31.581117",
+        "category": "system_analyst"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/otaylor",
+        "name": "Oliver Taylor",
+        "headline": "systems engineer | Building Innovative Solutions",
+        "location": "Stockholm, Sweden",
+        "industry": "Information Technology",
+        "profile_id": "otaylor",
+        "search_keyword": "systems engineer",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:50:31.581119",
+        "category": "system_analyst"
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "search_params": {
+    "category": "design",
+    "limit": 5,
+    "custom_keywords": null,
+    "location": null,
+    "search_timestamp": "2025-08-15T14:50:14.094919"
+  },
+  "results": {
+    "total_found": 5,
+    "profiles": [
+      {
+        "profile_url": "https://linkedin.com/in/elizabethl",
+        "name": "Elizabeth Lopez",
+        "headline": "Freelance UX designer | Brand & Digital",
+        "location": "Dublin, Ireland",
+        "industry": "Marketing and Advertising",
+        "profile_id": "elizabethl",
+        "search_keyword": "UX designer",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:50:14.094852",
+        "category": "design"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/kbennett",
+        "name": "Katherine Bennett",
+        "headline": "Senior UI designer at Creative Agency",
+        "location": "New York, NY",
+        "industry": "Design",
+        "profile_id": "kbennett",
+        "search_keyword": "UI designer",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:50:14.094854",
+        "category": "design"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/daniel-patel",
+        "name": "Daniel Patel",
+        "headline": "product designer | User-Centered Design",
+        "location": "Toronto, ON",
+        "industry": "Design",
+        "profile_id": "daniel-patel",
+        "search_keyword": "product designer",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:50:14.094855",
+        "category": "design"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/yasming",
+        "name": "Yasmin Garcia",
+        "headline": "Freelance graphic designer | Brand & Digital",
+        "location": "Austin, TX",
+        "industry": "Design",
+        "profile_id": "yasming",
+        "search_keyword": "graphic designer",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:50:14.094857",
+        "category": "design"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/daniels",
+        "name": "Daniel Singh",
+        "headline": "Freelance web designer | Brand & Digital",
+        "location": "London, UK",
+        "industry": "Marketing and Advertising",
+        "profile_id": "daniels",
+        "search_keyword": "web designer",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:50:14.094858",
+        "category": "design"
+      }
+    ]
+  }
+}
