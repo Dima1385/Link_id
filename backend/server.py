@@ -83,22 +83,23 @@ class LinkedInSearchService:
         self.api = None
         self.executor = ThreadPoolExecutor(max_workers=2)
         self.connection_attempts = 0
-        self.max_connection_attempts = 3
+        self.max_connection_attempts = 2  # Reduced attempts
+        self.scraper = RealLinkedInScraper()  # Add real scraper
         self.category_mappings = {
             ProfileCategory.PROGRAMMING: {
-                "keywords": ["software engineer", "developer", "programmer", "backend developer", "frontend developer", "full stack developer"],
+                "keywords": ["software engineer", "developer", "python developer", "javascript developer", "full stack developer"],
                 "industries": ["Computer Software", "Information Technology", "Internet"]
             },
             ProfileCategory.DESIGN: {
-                "keywords": ["designer", "UX designer", "UI designer", "graphic designer", "product designer", "web designer"],
+                "keywords": ["UX designer", "UI designer", "product designer", "graphic designer", "web designer"],
                 "industries": ["Design", "Computer Software", "Marketing and Advertising"]
             },
             ProfileCategory.MARKETING: {
-                "keywords": ["marketing manager", "digital marketing", "marketing specialist", "social media manager", "content marketing"],
+                "keywords": ["marketing manager", "digital marketing", "marketing specialist", "growth marketing", "content marketing"],
                 "industries": ["Marketing and Advertising", "Internet", "Public Relations"]
             },
             ProfileCategory.SYSTEM_ANALYST: {
-                "keywords": ["system analyst", "business analyst", "data analyst", "systems engineer", "IT analyst"],
+                "keywords": ["business analyst", "system analyst", "data analyst", "IT analyst", "systems engineer"],
                 "industries": ["Computer Software", "Information Technology", "Management Consulting"]
             }
         }
