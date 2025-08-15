@@ -16,6 +16,7 @@ from enum import Enum
 from concurrent.futures import ThreadPoolExecutor
 import aiofiles
 from linkedin_api import Linkedin
+from linkedin_scraper import RealLinkedInScraper
 
 
 ROOT_DIR = Path(__file__).parent
