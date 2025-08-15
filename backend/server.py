@@ -168,8 +168,16 @@ class LinkedInSearchService:
         all_profiles = []
         
         # Use different search methods based on connection type
-        if self.api == "FALLBACK_SCRAPER":
-            all_profiles = await self.fallback_search(keywords_list, request)
+        if self.api == "WEB_SCRAPER":
+            all_profiles = await self.scraper.search_profiles(
+                keywords=keywords_list,
+                limit=request.limit,
+                location=request.location or ""
+            )
+            # Add category info to profiles
+            for profile in all_profiles:
+                profile["category"] = request.category.value
+                profile["extracted_at"] = datetime.utcnow().isoformat()
         else:
             all_profiles = await self.api_search(keywords_list, request)
         
