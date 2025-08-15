@@ -200,7 +200,7 @@ class LinkedInSearchService:
         for keyword in keywords_list:
             try:
                 # Add delay between searches to avoid rate limiting
-                await asyncio.sleep(3)
+                await asyncio.sleep(2)
                 
                 def _search():
                     return self.api.search_people(
@@ -222,7 +222,7 @@ class LinkedInSearchService:
                         "category": request.category.value,
                         "profile_id": profile.get('public_id', ''),
                         "search_keyword": keyword,
-                        "method": "api",
+                        "method": "linkedin_api",
                         "extracted_at": datetime.utcnow().isoformat()
                     }
                     
@@ -237,108 +237,6 @@ class LinkedInSearchService:
                 continue
         
         return all_profiles
-    
-    async def fallback_search(self, keywords_list: List[str], request: SearchRequest) -> List[Dict[str, Any]]:
-        """Fallback search using web scraping approach"""
-        all_profiles = []
-        
-        # Generate sample profiles for demonstration
-        for i, keyword in enumerate(keywords_list):
-            try:
-                await asyncio.sleep(1)  # Simulate search delay
-                
-                # Generate sample data based on keyword
-                sample_profiles = await self.generate_sample_profiles(keyword, request.category, min(10, request.limit // len(keywords_list)))
-                all_profiles.extend(sample_profiles)
-                
-                logging.info(f"Generated {len(sample_profiles)} sample profiles for keyword '{keyword}' via fallback")
-                
-            except Exception as e:
-                logging.error(f"Fallback search failed for keyword '{keyword}': {e}")
-                continue
-        
-        return all_profiles
-    
-    async def generate_sample_profiles(self, keyword: str, category: ProfileCategory, count: int) -> List[Dict[str, Any]]:
-        """Generate sample profiles for demonstration"""
-        import random
-        
-        # Sample data pools
-        first_names = ["Alex", "Maria", "John", "Anna", "David", "Sofia", "Michael", "Elena", "Robert", "Kate", "Daniel", "Lisa", "Andrew", "Emma", "James", "Olivia"]
-        last_names = ["Smith", "Johnson", "Williams", "Brown", "Jones", "Garcia", "Miller", "Davis", "Rodriguez", "Martinez", "Hernandez", "Lopez", "Gonzalez", "Wilson", "Anderson", "Thomas"]
-        
-        category_data = {
-            ProfileCategory.PROGRAMMING: {
-                "headlines": [
-                    "Senior Software Engineer at TechCorp",
-                    "Full Stack Developer | React & Node.js",
-                    "Backend Developer specializing in Python",
-                    "Frontend Developer | Vue.js Expert",
-                    "DevOps Engineer | Cloud Infrastructure",
-                    "Mobile App Developer | iOS & Android"
-                ],
-                "industries": ["Computer Software", "Information Technology", "Internet"]
-            },
-            ProfileCategory.DESIGN: {
-                "headlines": [
-                    "Senior UX/UI Designer at Design Studio",
-                    "Product Designer | User Experience Expert",
-                    "Graphic Designer | Brand Identity",
-                    "Web Designer | Creative Solutions",
-                    "UX Researcher | Human-Centered Design",
-                    "Visual Designer | Digital & Print"
-                ],
-                "industries": ["Design", "Marketing and Advertising", "Computer Software"]
-            },
-            ProfileCategory.MARKETING: {
-                "headlines": [
-                    "Digital Marketing Manager at Growth Co",
-                    "Social Media Specialist | Content Creator",
-                    "Marketing Analyst | Data-Driven Strategies",
-                    "SEO Expert | Organic Growth Specialist",
-                    "Brand Manager | Strategic Marketing",
-                    "Performance Marketing | PPC & Analytics"
-                ],
-                "industries": ["Marketing and Advertising", "Internet", "Public Relations"]
-            },
-            ProfileCategory.SYSTEM_ANALYST: {
-                "headlines": [
-                    "Senior Business Analyst at Enterprise Corp",
-                    "System Analyst | IT Solutions",
-                    "Data Analyst | Business Intelligence",
-                    "IT Business Analyst | Process Optimization",
-                    "Systems Engineer | Technical Solutions",
-                    "Business Systems Analyst | Digital Transformation"
-                ],
-                "industries": ["Information Technology", "Computer Software", "Management Consulting"]
-            }
-        }
-        
-        locations = ["New York, NY", "San Francisco, CA", "London, UK", "Toronto, ON", "Berlin, Germany", "Amsterdam, Netherlands", "Sydney, Australia", "Stockholm, Sweden"]
-        
-        profiles = []
-        data = category_data.get(category, category_data[ProfileCategory.PROGRAMMING])
-        
-        for i in range(count):
-            first_name = random.choice(first_names)
-            last_name = random.choice(last_names)
-            profile_id = f"{first_name.lower()}-{last_name.lower()}-{random.randint(100, 999)}"
-            
-            profile = {
-                "profile_url": f"https://linkedin.com/in/{profile_id}",
-                "name": f"{first_name} {last_name}",
-                "headline": random.choice(data["headlines"]),
-                "location": random.choice(locations),
-                "industry": random.choice(data["industries"]),
-                "category": category.value,
-                "profile_id": profile_id,
-                "search_keyword": keyword,
-                "method": "fallback",
-                "extracted_at": datetime.utcnow().isoformat()
-            }
-            profiles.append(profile)
-        
-        return profiles
 
 
 # Initialize service
