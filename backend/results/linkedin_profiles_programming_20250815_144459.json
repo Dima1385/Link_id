@@ -1,0 +1,86 @@
+{
+  "search_params": {
+    "category": "programming",
+    "limit": 10,
+    "custom_keywords": null,
+    "location": null,
+    "search_timestamp": "2025-08-15T14:44:59.501575"
+  },
+  "results": {
+    "total_found": 6,
+    "profiles": [
+      {
+        "profile_url": "https://linkedin.com/in/john-martinez-431",
+        "name": "John Martinez",
+        "headline": "Backend Developer specializing in Python",
+        "location": "Toronto, ON",
+        "industry": "Internet",
+        "category": "programming",
+        "profile_id": "john-martinez-431",
+        "search_keyword": "software engineer",
+        "method": "fallback",
+        "extracted_at": "2025-08-15T14:44:54.497258"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/robert-lopez-593",
+        "name": "Robert Lopez",
+        "headline": "Frontend Developer | Vue.js Expert",
+        "location": "Sydney, Australia",
+        "industry": "Information Technology",
+        "category": "programming",
+        "profile_id": "robert-lopez-593",
+        "search_keyword": "developer",
+        "method": "fallback",
+        "extracted_at": "2025-08-15T14:44:55.498711"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/maria-lopez-265",
+        "name": "Maria Lopez",
+        "headline": "Full Stack Developer | React & Node.js",
+        "location": "Amsterdam, Netherlands",
+        "industry": "Computer Software",
+        "category": "programming",
+        "profile_id": "maria-lopez-265",
+        "search_keyword": "programmer",
+        "method": "fallback",
+        "extracted_at": "2025-08-15T14:44:56.499246"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/john-rodriguez-286",
+        "name": "John Rodriguez",
+        "headline": "Full Stack Developer | React & Node.js",
+        "location": "Toronto, ON",
+        "industry": "Computer Software",
+        "category": "programming",
+        "profile_id": "john-rodriguez-286",
+        "search_keyword": "backend developer",
+        "method": "fallback",
+        "extracted_at": "2025-08-15T14:44:57.499869"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/maria-garcia-454",
+        "name": "Maria Garcia",
+        "headline": "Frontend Developer | Vue.js Expert",
+        "location": "London, UK",
+        "industry": "Computer Software",
+        "category": "programming",
+        "profile_id": "maria-garcia-454",
+        "search_keyword": "frontend developer",
+        "method": "fallback",
+        "extracted_at": "2025-08-15T14:44:58.500737"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/sofia-rodriguez-920",
+        "name": "Sofia Rodriguez",
+        "headline": "Senior Software Engineer at TechCorp",
+        "location": "San Francisco, CA",
+        "industry": "Computer Software",
+        "category": "programming",
+        "profile_id": "sofia-rodriguez-920",
+        "search_keyword": "full stack developer",
+        "method": "fallback",
+        "extracted_at": "2025-08-15T14:44:59.501392"
+      }
+    ]
+  }
+}
