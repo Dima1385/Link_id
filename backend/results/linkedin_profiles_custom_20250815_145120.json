@@ -1,0 +1,74 @@
+{
+  "search_params": {
+    "category": "custom",
+    "limit": 5,
+    "custom_keywords": "React developer",
+    "location": null,
+    "search_timestamp": "2025-08-15T14:51:20.984322"
+  },
+  "results": {
+    "total_found": 5,
+    "profiles": [
+      {
+        "profile_url": "https://linkedin.com/in/zachary-patel",
+        "name": "Zachary Patel",
+        "headline": "Senior React developer at Tech Company",
+        "location": "Dublin, Ireland",
+        "industry": "Computer Software",
+        "profile_id": "zachary-patel",
+        "search_keyword": "React developer",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:51:20.984250",
+        "category": "custom"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/twilliams",
+        "name": "Tiffany Williams",
+        "headline": "Experienced React developer | Full Stack Development",
+        "location": "Amsterdam, Netherlands",
+        "industry": "Computer Software",
+        "profile_id": "twilliams",
+        "search_keyword": "React developer",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:51:20.984252",
+        "category": "custom"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/victoria-kumar-70",
+        "name": "Victoria Kumar",
+        "headline": "Experienced React developer | Full Stack Development",
+        "location": "Copenhagen, Denmark",
+        "industry": "Computer Software",
+        "profile_id": "victoria-kumar-70",
+        "search_keyword": "React developer",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:51:20.984254",
+        "category": "custom"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/xander-evans-44",
+        "name": "Xander Evans",
+        "headline": "React developer | Building Innovative Solutions",
+        "location": "Toronto, ON",
+        "industry": "Information Technology",
+        "profile_id": "xander-evans-44",
+        "search_keyword": "React developer",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:51:20.984255",
+        "category": "custom"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/elizabeth-anderson-45",
+        "name": "Elizabeth Anderson",
+        "headline": "React developer | Building Innovative Solutions",
+        "location": "Austin, TX",
+        "industry": "Computer Software",
+        "profile_id": "elizabeth-anderson-45",
+        "search_keyword": "React developer",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:51:20.984257",
+        "category": "custom"
+      }
+    ]
+  }
+}
