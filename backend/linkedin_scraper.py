@@ -8,6 +8,7 @@ import logging
 import random
 import re
 from urllib.parse import quote_plus, urljoin
+from datetime import datetime
 
 
 class RealLinkedInScraper:
