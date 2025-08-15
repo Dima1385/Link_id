@@ -1,0 +1,74 @@
+{
+  "search_params": {
+    "category": "design",
+    "limit": 5,
+    "custom_keywords": null,
+    "location": null,
+    "search_timestamp": "2025-08-15T14:48:50.621202"
+  },
+  "results": {
+    "total_found": 5,
+    "profiles": [
+      {
+        "profile_url": "https://linkedin.com/in/danielh",
+        "name": "Daniel Harrison",
+        "headline": "Freelance UX designer | Brand & Digital",
+        "location": "Toronto, ON",
+        "industry": "Computer Software",
+        "profile_id": "danielh",
+        "search_keyword": "UX designer",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:48:50.621121",
+        "category": "design"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/jonathan-chen",
+        "name": "Jonathan Chen",
+        "headline": "UI designer | User-Centered Design",
+        "location": "Stockholm, Sweden",
+        "industry": "Design",
+        "profile_id": "jonathan-chen",
+        "search_keyword": "UI designer",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:48:50.621123",
+        "category": "design"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/williamk",
+        "name": "William Kumar",
+        "headline": "Senior product designer at Creative Agency",
+        "location": "Berlin, Germany",
+        "industry": "Marketing and Advertising",
+        "profile_id": "williamk",
+        "search_keyword": "product designer",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:48:50.621125",
+        "category": "design"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/rjohnson",
+        "name": "Rebecca Johnson",
+        "headline": "Freelance graphic designer | Brand & Digital",
+        "location": "Vancouver, BC",
+        "industry": "Marketing and Advertising",
+        "profile_id": "rjohnson",
+        "search_keyword": "graphic designer",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:48:50.621126",
+        "category": "design"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/francesco-johnson",
+        "name": "Francesco Johnson",
+        "headline": "web designer | UX Research & Strategy",
+        "location": "London, UK",
+        "industry": "Design",
+        "profile_id": "francesco-johnson",
+        "search_keyword": "web designer",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:48:50.621128",
+        "category": "design"
+      }
+    ]
+  }
+}
