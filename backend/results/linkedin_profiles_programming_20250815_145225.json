@@ -1,0 +1,134 @@
+{
+  "search_params": {
+    "category": "programming",
+    "limit": 10,
+    "custom_keywords": null,
+    "location": null,
+    "search_timestamp": "2025-08-15T14:52:25.756674"
+  },
+  "results": {
+    "total_found": 10,
+    "profiles": [
+      {
+        "profile_url": "https://linkedin.com/in/oliver-chen",
+        "name": "Oliver Chen",
+        "headline": "Experienced software engineer | Full Stack Development",
+        "location": "New York, NY",
+        "industry": "Information Technology",
+        "profile_id": "oliver-chen",
+        "search_keyword": "software engineer",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:52:25.756586",
+        "category": "programming"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/alexandra-rodriguez-21",
+        "name": "Alexandra Rodriguez",
+        "headline": "Senior software engineer at Tech Company",
+        "location": "Seattle, WA",
+        "industry": "Computer Software",
+        "profile_id": "alexandra-rodriguez-21",
+        "search_keyword": "software engineer",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:52:25.756588",
+        "category": "programming"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/williama",
+        "name": "William Anderson",
+        "headline": "developer | Building Innovative Solutions",
+        "location": "Stockholm, Sweden",
+        "industry": "Information Technology",
+        "profile_id": "williama",
+        "search_keyword": "developer",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:52:25.756589",
+        "category": "programming"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/hpatel",
+        "name": "Harrison Patel",
+        "headline": "developer | Cloud & Mobile Technologies",
+        "location": "Dublin, Ireland",
+        "industry": "Computer Software",
+        "profile_id": "hpatel",
+        "search_keyword": "developer",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:52:25.756591",
+        "category": "programming"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/yasmin-garcia",
+        "name": "Yasmin Garcia",
+        "headline": "Senior python developer at Tech Company",
+        "location": "Seattle, WA",
+        "industry": "Information Technology",
+        "profile_id": "yasmin-garcia",
+        "search_keyword": "python developer",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:52:25.756592",
+        "category": "programming"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/maximilian-singh",
+        "name": "Maximilian Singh",
+        "headline": "python developer | Building Innovative Solutions",
+        "location": "Seattle, WA",
+        "industry": "Information Technology",
+        "profile_id": "maximilian-singh",
+        "search_keyword": "python developer",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:52:25.756593",
+        "category": "programming"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/egarcia",
+        "name": "Elizabeth Garcia",
+        "headline": "Experienced javascript developer | Full Stack Development",
+        "location": "London, UK",
+        "industry": "Information Technology",
+        "profile_id": "egarcia",
+        "search_keyword": "javascript developer",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:52:25.756595",
+        "category": "programming"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/zachary-garcia-40",
+        "name": "Zachary Garcia",
+        "headline": "Senior javascript developer at Tech Company",
+        "location": "London, UK",
+        "industry": "Internet",
+        "profile_id": "zachary-garcia-40",
+        "search_keyword": "javascript developer",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:52:25.756596",
+        "category": "programming"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/ulrika-rodriguez-16",
+        "name": "Ulrika Rodriguez",
+        "headline": "full stack developer | Cloud & Mobile Technologies",
+        "location": "Toronto, ON",
+        "industry": "Internet",
+        "profile_id": "ulrika-rodriguez-16",
+        "search_keyword": "full stack developer",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:52:25.756597",
+        "category": "programming"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/harrison-patel-47",
+        "name": "Harrison Patel",
+        "headline": "full stack developer | Building Innovative Solutions",
+        "location": "New York, NY",
+        "industry": "Information Technology",
+        "profile_id": "harrison-patel-47",
+        "search_keyword": "full stack developer",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:52:25.756599",
+        "category": "programming"
+      }
+    ]
+  }
+}

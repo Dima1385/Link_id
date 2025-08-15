@@ -1,0 +1,74 @@
+{
+  "search_params": {
+    "category": "design",
+    "limit": 5,
+    "custom_keywords": null,
+    "location": null,
+    "search_timestamp": "2025-08-15T14:52:34.575477"
+  },
+  "results": {
+    "total_found": 5,
+    "profiles": [
+      {
+        "profile_url": "https://linkedin.com/in/natashab",
+        "name": "Natasha Bennett",
+        "headline": "UX designer | User-Centered Design",
+        "location": "San Francisco, CA",
+        "industry": "Marketing and Advertising",
+        "profile_id": "natashab",
+        "search_keyword": "UX designer",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:52:34.575407",
+        "category": "design"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/benjaminf",
+        "name": "Benjamin Fischer",
+        "headline": "Senior UI designer at Creative Agency",
+        "location": "New York, NY",
+        "industry": "Computer Software",
+        "profile_id": "benjaminf",
+        "search_keyword": "UI designer",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:52:34.575409",
+        "category": "design"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/william-fischer",
+        "name": "William Fischer",
+        "headline": "product designer | UX Research & Strategy",
+        "location": "Dublin, Ireland",
+        "industry": "Computer Software",
+        "profile_id": "william-fischer",
+        "search_keyword": "product designer",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:52:34.575410",
+        "category": "design"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/victoria-patel-98",
+        "name": "Victoria Patel",
+        "headline": "graphic designer | UX Research & Strategy",
+        "location": "Dublin, Ireland",
+        "industry": "Marketing and Advertising",
+        "profile_id": "victoria-patel-98",
+        "search_keyword": "graphic designer",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:52:34.575412",
+        "category": "design"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/rkumar",
+        "name": "Rebecca Kumar",
+        "headline": "Senior web designer at Creative Agency",
+        "location": "Vancouver, BC",
+        "industry": "Computer Software",
+        "profile_id": "rkumar",
+        "search_keyword": "web designer",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:52:34.575413",
+        "category": "design"
+      }
+    ]
+  }
+}

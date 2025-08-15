@@ -1,0 +1,74 @@
+{
+  "search_params": {
+    "category": "marketing",
+    "limit": 8,
+    "custom_keywords": null,
+    "location": null,
+    "search_timestamp": "2025-08-15T14:52:43.096876"
+  },
+  "results": {
+    "total_found": 5,
+    "profiles": [
+      {
+        "profile_url": "https://linkedin.com/in/leonardoc",
+        "name": "Leonardo Chen",
+        "headline": "marketing manager | Growth & Strategy",
+        "location": "Dublin, Ireland",
+        "industry": "Internet",
+        "profile_id": "leonardoc",
+        "search_keyword": "marketing manager",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:52:43.096803",
+        "category": "marketing"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/harrison-o'connor-16",
+        "name": "Harrison O'Connor",
+        "headline": "Digital digital marketing Specialist",
+        "location": "Toronto, ON",
+        "industry": "Public Relations",
+        "profile_id": "harrison-o'connor-16",
+        "search_keyword": "digital marketing",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:52:43.096805",
+        "category": "marketing"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/catherined",
+        "name": "Catherine Davidson",
+        "headline": "marketing specialist | Growth & Strategy",
+        "location": "New York, NY",
+        "industry": "Marketing and Advertising",
+        "profile_id": "catherined",
+        "search_keyword": "marketing specialist",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:52:43.096806",
+        "category": "marketing"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/htaylor",
+        "name": "Harrison Taylor",
+        "headline": "Digital growth marketing Specialist",
+        "location": "London, UK",
+        "industry": "Public Relations",
+        "profile_id": "htaylor",
+        "search_keyword": "growth marketing",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:52:43.096808",
+        "category": "marketing"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/tiffanyl",
+        "name": "Tiffany Lopez",
+        "headline": "content marketing | Growth & Strategy",
+        "location": "San Francisco, CA",
+        "industry": "Marketing and Advertising",
+        "profile_id": "tiffanyl",
+        "search_keyword": "content marketing",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:52:43.096809",
+        "category": "marketing"
+      }
+    ]
+  }
+}
