@@ -154,7 +154,7 @@ class RealLinkedInScraper:
                 "profile_id": profile_id,
                 "search_keyword": keyword,
                 "method": "web_scraping",
-                "extracted_at": asyncio.get_event_loop().time()
+                "extracted_at": datetime.utcnow().isoformat()
             }
             
             return profile
