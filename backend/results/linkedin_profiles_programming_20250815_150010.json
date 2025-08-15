@@ -1,0 +1,74 @@
+{
+  "search_params": {
+    "category": "programming",
+    "limit": 5,
+    "custom_keywords": null,
+    "location": "Kyiv",
+    "search_timestamp": "2025-08-15T15:00:10.614122"
+  },
+  "results": {
+    "total_found": 5,
+    "profiles": [
+      {
+        "profile_url": "https://linkedin.com/in/elizabeth-bennett",
+        "name": "Elizabeth Bennett",
+        "headline": "software engineer | Building Innovative Solutions",
+        "location": "Kyiv",
+        "industry": "Internet",
+        "profile_id": "elizabeth-bennett",
+        "search_keyword": "software engineer",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T15:00:10.614038",
+        "category": "programming"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/oliver-anderson",
+        "name": "Oliver Anderson",
+        "headline": "developer | Building Innovative Solutions",
+        "location": "Kyiv",
+        "industry": "Computer Software",
+        "profile_id": "oliver-anderson",
+        "search_keyword": "developer",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T15:00:10.614040",
+        "category": "programming"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/nanderson",
+        "name": "Natasha Anderson",
+        "headline": "python developer | Building Innovative Solutions",
+        "location": "Kyiv",
+        "industry": "Internet",
+        "profile_id": "nanderson",
+        "search_keyword": "python developer",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T15:00:10.614041",
+        "category": "programming"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/victoria-davidson-66",
+        "name": "Victoria Davidson",
+        "headline": "Experienced javascript developer | Full Stack Development",
+        "location": "Kyiv",
+        "industry": "Computer Software",
+        "profile_id": "victoria-davidson-66",
+        "search_keyword": "javascript developer",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T15:00:10.614042",
+        "category": "programming"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/tpatel",
+        "name": "Tiffany Patel",
+        "headline": "Senior full stack developer at Tech Company",
+        "location": "Kyiv",
+        "industry": "Computer Software",
+        "profile_id": "tpatel",
+        "search_keyword": "full stack developer",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T15:00:10.614044",
+        "category": "programming"
+      }
+    ]
+  }
+}
