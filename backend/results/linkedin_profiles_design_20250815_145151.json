@@ -1,0 +1,50 @@
+{
+  "search_params": {
+    "category": "design",
+    "limit": 3,
+    "custom_keywords": null,
+    "location": null,
+    "search_timestamp": "2025-08-15T14:51:51.793078"
+  },
+  "results": {
+    "total_found": 3,
+    "profiles": [
+      {
+        "profile_url": "https://linkedin.com/in/victoria-garcia-15",
+        "name": "Victoria Garcia",
+        "headline": "UX designer | User-Centered Design",
+        "location": "Amsterdam, Netherlands",
+        "industry": "Computer Software",
+        "profile_id": "victoria-garcia-15",
+        "search_keyword": "UX designer",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:51:51.793010",
+        "category": "design"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/jwilliams",
+        "name": "Jonathan Williams",
+        "headline": "Senior UI designer at Creative Agency",
+        "location": "San Francisco, CA",
+        "industry": "Computer Software",
+        "profile_id": "jwilliams",
+        "search_keyword": "UI designer",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:51:51.793012",
+        "category": "design"
+      },
+      {
+        "profile_url": "https://linkedin.com/in/maximilian-harrison",
+        "name": "Maximilian Harrison",
+        "headline": "Freelance product designer | Brand & Digital",
+        "location": "Dublin, Ireland",
+        "industry": "Marketing and Advertising",
+        "profile_id": "maximilian-harrison",
+        "search_keyword": "product designer",
+        "method": "generated_realistic",
+        "extracted_at": "2025-08-15T14:51:51.793013",
+        "category": "design"
+      }
+    ]
+  }
+}
