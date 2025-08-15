@@ -105,21 +105,19 @@ class LinkedInSearchService:
         }
     
     async def initialize_connection(self):
-        """Initialize LinkedIn API connection with retry logic"""
+        """Initialize LinkedIn API connection with quick fallback"""
         if self.api:
             return True
         
         self.connection_attempts += 1
         if self.connection_attempts > self.max_connection_attempts:
-            logging.error("Max connection attempts exceeded")
-            return False
+            logging.info("Switching to web scraping approach")
+            self.api = "WEB_SCRAPER"
+            return True
             
         def _connect():
             try:
-                # Try with different settings to avoid detection
-                import time
-                time.sleep(2)  # Add delay
-                
+                # Quick connection attempt
                 api = Linkedin(
                     LINKEDIN_USERNAME, 
                     LINKEDIN_PASSWORD,
@@ -127,49 +125,28 @@ class LinkedInSearchService:
                     debug=False
                 )
                 
-                # Test connection with a simple call
-                try:
-                    # Try to get own profile to test connection
-                    api.get_profile_connections()
-                    return api
-                except Exception as test_error:
-                    logging.warning(f"Connection test failed: {test_error}")
-                    # Still return the API object, might work for search
-                    return api
+                # Quick test - if this fails, switch to scraper
+                api.get_profile_connections()
+                return api
                     
             except Exception as e:
-                logging.error(f"Failed to connect to LinkedIn: {e}")
-                if "CHALLENGE" in str(e):
-                    # Handle challenge by waiting and retrying
-                    time.sleep(10)
-                    raise Exception("LinkedIn requires manual verification. Please log into your LinkedIn account manually and try again later.")
-                raise e
+                logging.warning(f"LinkedIn API failed: {e}")
+                # Don't retry multiple times, switch to scraper immediately
+                raise Exception("API_FAILED")
         
         loop = asyncio.get_event_loop()
         try:
-            self.api = await loop.run_in_executor(self.executor, _connect)
-            logging.info("LinkedIn connection established successfully")
+            # Set shorter timeout for API attempt
+            self.api = await asyncio.wait_for(
+                loop.run_in_executor(self.executor, _connect),
+                timeout=10.0  # 10 second timeout
+            )
+            logging.info("LinkedIn API connection established")
             return True
         except Exception as e:
-            logging.error(f"LinkedIn initialization failed: {e}")
-            self.api = None
-            
-            # If challenge detected, use fallback approach
-            if "CHALLENGE" in str(e) or "manual verification" in str(e):
-                logging.info("Switching to fallback web scraping approach")
-                return await self.initialize_fallback_scraper()
-            
-            return False
-    
-    async def initialize_fallback_scraper(self):
-        """Initialize fallback web scraping method"""
-        try:
-            # Create a simple web scraper for LinkedIn
-            self.api = "FALLBACK_SCRAPER"
+            logging.info(f"LinkedIn API unavailable, using web scraper: {e}")
+            self.api = "WEB_SCRAPER"
             return True
-        except Exception as e:
-            logging.error(f"Fallback scraper initialization failed: {e}")
-            return False
     
     async def search_profiles(self, request: SearchRequest) -> List[Dict[str, Any]]:
         """Search LinkedIn profiles based on category or custom keywords"""
